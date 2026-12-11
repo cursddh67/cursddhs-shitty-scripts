@@ -11,7 +11,7 @@ local p = Pla.LocalPlayer
 local function onCharacterAdded(char)
     local humanoid = char:WaitForChild("Humanoid")
     humanoid.Died:Connect(function()
-        local tag = humanoid:FindFirstChild("creator") --btw creator isnt always it
+        local tag = humanoid:FindFirstChild("creator") --sometimes it aint creator but wtv
         if tag and tag.Value and tag.Value ~= p then
             print("you were killed by: " .. tag.Value.Name)
         end
